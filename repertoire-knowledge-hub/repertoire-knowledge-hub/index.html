@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Browse books and collections at Repertoire Knowledge Hub.">
+  <title>Repertoire Knowledge Hub</title>
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+<div class="sticky-header">
+    <div class="announcement">
+  <div class="announcement-track">
+    <span>Welcome to Repertoire Knowledge Hub. Happy Shopping!</span>
+    <span>Discover books that inspire, educate and transform.</span>
+    <span>Welcome to Repertoire Knowledge Hub. Happy Shopping!</span>
+  </div>
+</div>
+<header class="main-header">
+   <!-- Website Logo -->
+  <div class="logo">
+    <i>📚</i>
+    <div>Repertoire<small>Knowledge Hub</small></div>
+  </div>
+
+  <!-- Search Bar -->
+  <div class="header-search">
+    <input id="q" type="search" placeholder="Search books or authors…">
+    <span>⌕</span>
+  </div>
+
+  <!-- Header Actions -->
+  <div class="header-actions">
+    <select id="cur" aria-label="Currency">
+      <option>NGN</option>
+      <option>USD</option>
+      <option>GBP</option>
+    </select>
+
+    <button class="login-link" id="acc">Login</button>
+
+    <button class="ib" id="cartbtn" aria-label="Cart">
+      🛒<span class="badge" id="cb">0</span>
+    </button>
+  </div>
+</header>
+</div>
+  <!-- Announcement Bar -->
+
+
+<section class="hero"><h1>Welcome</h1><p>To Repertoire Knowledge Hub</p></section>
+<main>
+  <select class="col" id="coll" aria-label="Browse collections"></select>
+  <div class="grid" id="grid"></div>
+</main>
+
+<button class="fab" id="cartfab" aria-label="Open cart">🛒<span class="badge" id="cb2">0</span></button>
+<a
+  class="fab"
+  id="wafab"
+  href="https://wa.me/2349157795851"
+  target="_blank"
+  rel="noopener noreferrer"
+  aria-label="Chat with us on WhatsApp"
+>
+  <img
+    src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+    alt="WhatsApp"
+    width="32"
+    height="32"
+  >
+</a>
+
+<aside class="panel" id="drawer">
+  <h2>Your cart <button class="ib" id="cx" style="width:34px;height:34px">✕</button></h2>
+  <div id="items"></div>
+  <div class="tot"><span>Total</span><span id="tot"></span></div>
+  <button class="add" id="co">Checkout</button>
+</aside>
+
+<aside class="panel" id="chat">
+  <div class="ch"><div class="logo"><i>📚</i></div><div><b>Repertoire Knowledge Hub</b><small>Typically replies within 10 minutes</small></div><button id="chx" aria-label="Close">✕</button></div>
+  <div id="msgs"><div class="m">Hi, welcome to Repertoire Knowledge Hub, how can we help you today 🙂</div></div>
+  <div class="wa">Prefer WhatsApp? <a id="walink" href="https://wa.me/2340000000000" target="_blank" rel="noopener">Continue there</a></div>
+  <form class="cf" id="cf" onsubmit="return false"><input id="ci" placeholder="Type a message.."><button id="cs" aria-label="Send">➤</button></form>
+</aside>
+<section id="admin"><div class="w">
+<h2>Admin · Add a book</h2><p class="note" id="anote">Checking access…</p>
+
+<div id="loginBox">
+  <label class="fld">Admin email</label>
+  <input class="in" id="adminEmail" type="email"
+         placeholder="Enter admin email" autocomplete="username">
+
+  <label class="fld">Password</label>
+  <input class="in" id="adminPassword" type="password"
+         placeholder="Enter password" autocomplete="current-password">
+
+  <button class="add" id="adminLogin" type="button"
+          style="width:100%;margin-top:16px">
+    Sign in
+  </button>
+
+  <p class="note" id="loginMessage"></p>
+</div>
+
+<div id="aform" style="display:none">
+<label class="fld">Book title</label><input class="in" id="an" placeholder="e.g. Why Am I A Boy">
+<label class="fld">Author</label><input class="in" id="aa" placeholder="e.g. Chiedozie Eze">
+<label class="fld">Collection</label><input class="in" id="ac" list="cl" placeholder="e.g. Teens"><datalist id="cl"><option>Children</option><option>Teens</option><option>Parenting</option><option>Self-Development</option></datalist>
+<label class="fld">Price (₦)</label><input class="in" id="ap" type="number" min="0" inputmode="numeric" placeholder="10000">
+<label class="fld">Cover image</label><input class="in" id="af" type="file" accept="image/*">
+<div id="pv"><img id="pvimg" alt=""><div id="pvi"></div></div>
+<button class="add" id="asave" style="width:100%;margin-top:16px">Upload &amp; save</button>
+<h3 style="margin-top:28px">Books in store</h3><div id="alist"></div></div>
+<p class="note"><a href="#" id="aback" style="color:var(--pri2);font-weight:700">← Back to store</a></p>
+</div></section>
+<!-- Website Footer -->
+<footer class="site-footer">
+  <div class="footer-main">
+
+    <!-- Contact Information -->
+    <div class="footer-contact">
+      <h3>REPERTOIRE KNOWLEDGE HUB</h3>
+
+      <a href="./index.html">Home</a>
+
+      <h4>CONTACT US</h4>
+
+      <p>
+        <span>☎</span>
+        <a href="https://wa.me/2349157795851">09157795851</a>
+      </p>
+
+      <p>
+        <span>⌖</span>
+        <span>YOUR BUSINESS ADDRESS, CITY, STATE, NIGERIA</span>
+      </p>
+
+      <p>
+        <span>✉</span>
+        <a href="mailto:YOUR_EMAIL@example.com">
+          tonypetalala@gmail.com
+        </a>
+      </p>
+
+      <div class="footer-socials">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-newsletter">
+      <h4>SIGN UP FOR DISCOUNTS &amp; UPDATES</h4>
+
+      <p>Be the first to know about new books and special offers.</p>
+
+      <input
+        type="email"
+        id="newsletterEmail"
+        placeholder="Enter your email address"
+      >
+
+      <button type="button" id="newsletterBtn">
+        Subscribe
+      </button>
+
+      <a href="#about" class="about-link">About Us</a>
+    </div>
+
+  </div>
+
+  <!-- Copyright -->
+  <div class="footer-bottom">
+    <p>© 2026 Repertoire Knowledge Hub. All rights reserved.</p>
+  </div>
+</footer>
+<div id="toast"></div>
+  <script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>
