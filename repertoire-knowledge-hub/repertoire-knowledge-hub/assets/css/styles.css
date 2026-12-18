@@ -641,3 +641,82 @@ main{max-width:1100px;margin:0 auto;padding:20px 16px 110px}
   position: relative;
   top: auto;
 }
+
+
+
+
+/* PAGINATION */
+#pagination {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 45px 0;
+}
+
+.page-numbers {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 5px;
+  background: #F1F0ED;
+  border-radius: 40px;
+}
+
+.page-number,
+.page-arrow {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: #1C1917;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.page-number:hover,
+.page-arrow:hover:not(:disabled) {
+  background: #E7E5E4;
+}
+
+.page-number.active {
+  background: #FFFFFF;
+  color: #A8553A;
+  font-weight: 700;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+}
+
+.page-arrow {
+  background: #F1F0ED;
+  font-size: 20px;
+}
+
+.page-arrow:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.page-dots {
+  padding: 0 8px;
+  color: #78716C;
+}
+
+@media (max-width: 480px) {
+  #pagination {
+    gap: 5px;
+  }
+
+  .page-numbers {
+    gap: 0;
+  }
+
+  .page-number,
+  .page-arrow {
+    width: 34px;
+    height: 34px;
+    font-size: 12px;
+  }
+}
